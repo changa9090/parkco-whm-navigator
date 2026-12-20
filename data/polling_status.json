@@ -1,9 +1,9 @@
 {
-  "last_polled_at": "2026-12-07T07:25:35+10:00",
-  "last_polled_date": "2026-12-07",
+  "last_polled_at": "2026-12-21T07:25:51+10:00",
+  "last_polled_date": "2026-12-21",
   "total_sources": 12,
   "live_verified_count": 12,
-  "changed_count": 8,
+  "changed_count": 7,
   "official_contact": "https://parklawyers.com.au/links/?lang=ko",
   "monitored_rules": {
     "postcodes_tables_1_to_6": {
@@ -317,7 +317,7 @@
       "bytes": 63394,
       "method": "curl_h2_ha_schema",
       "changed_since_last_poll": false,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_462_specified_work",
@@ -341,7 +341,7 @@
       "bytes": 61885,
       "method": "curl_h2_ha_schema",
       "changed_since_last_poll": false,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_8547_6month_limit",
@@ -365,7 +365,7 @@
       "bytes": 6164,
       "method": "curl_h2_ha_schema",
       "changed_since_last_poll": false,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_417_first_stream",
@@ -389,7 +389,7 @@
       "bytes": 50247,
       "method": "curl_h2_ha_schema",
       "changed_since_last_poll": false,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_uk_arrangements",
@@ -409,11 +409,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "045923ee7d71c595cce4af3bd80019c3d970474d7c065f6fd6ccb35892ac2f6f",
-      "bytes": 1320396,
+      "sha256": "a7ea83d83693f1501d3b65c3697cbb249c21ec3d179233fb67284d43adf9fb39",
+      "bytes": 1332008,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_whm_latest_news",
@@ -433,11 +433,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "58ab5939c5739c640342486be665c4e6ac473b9d20e792d4aeabb3216ffe5545",
-      "bytes": 1317111,
+      "sha256": "2c87619313fd192474a4f7e0b398bfcf09588dc45c93cfe5f118f732e53be7bc",
+      "bytes": 1328723,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "ha_country_caps",
@@ -457,11 +457,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "d3355eb09d2bdad76b1b167539da5d13dd1c44028ff3e5e9e89b1d2c12acfec8",
-      "bytes": 1322705,
+      "sha256": "2cf2137ff73f6b2a7ecb2485c7508ca6ce142be0b3ebb49b9b811bdca4d9cec3",
+      "bytes": 1334317,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "leg_mig_regs_1994",
@@ -481,11 +481,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "3156cb6825bf79cc288d9e099e0e74b3c6f448cfcde8d00604b9465fd43675c7",
-      "bytes": 63707,
+      "sha256": "aad2b75bbd4e51738d06930ab3b795380f69b775cd185c8b4bf0afe2016d8cbf",
+      "bytes": 65083,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "leg_lin_22_012",
@@ -505,11 +505,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "3668ef94b7eaf9126fc8fc87eba632a667077f5523f0a079c54facd486b805a9",
-      "bytes": 60817,
+      "sha256": "2d15d436c6f4c53b371f6e2b4f98ccd15e3b864b513dd5a4eafcd04fa1cf417b",
+      "bytes": 62206,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "leg_lin_22_013",
@@ -529,11 +529,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "406944e0326f99e4e1bd7bee36eced977456bc6d3c976075c9dfdfdb761a7031",
-      "bytes": 60808,
+      "sha256": "afedbd654b8ae7f263853c5fb0b4e348c1c23fd434d3ace13ee0872c119a3241",
+      "bytes": 62206,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "leg_lin_25_048",
@@ -553,11 +553,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "verified_2026-10-20",
       "http_code": 200,
-      "sha256": "0aa1c0e322a8335e27c805640ae8fae071e3b0a31bc779a94b7875fe093b6dbe",
-      "bytes": 60867,
+      "sha256": "0212e5764b071e3fdc3e7171494e94075da70fdff13e1f507ae87540427068b9",
+      "bytes": 62283,
       "method": "curl_h2_direct",
       "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "checked_at": "2026-12-21T07:25:51+10:00"
     },
     {
       "id": "fwo_piecework",
@@ -580,8 +580,8 @@
       "sha256": "bfd65d0ade3d39ab0ea099f3dddf5b17bb15324bdce090f07d66dbae67dffe7f",
       "bytes": 433243,
       "method": "curl_h2_direct",
-      "changed_since_last_poll": true,
-      "checked_at": "2026-12-07T07:25:35+10:00"
+      "changed_since_last_poll": false,
+      "checked_at": "2026-12-21T07:25:51+10:00"
     }
   ]
 }
